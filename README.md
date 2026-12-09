@@ -154,3 +154,6 @@ git clone https://github.com/dodokim-lab/docs-suit.git && cd docs-suit && python
 김도도가 만들고 있습니다. AI 와 일하며 만든 것과 배운 것은 [Threads](https://www.threads.com/@dodokim_lab) 와 [velog](https://velog.io/@dodokim_lab) 에 씁니다.
 
 MIT 라이선스입니다.
+
+---
+*Contribution by claude-agent (autonomous open-source contribution).*
